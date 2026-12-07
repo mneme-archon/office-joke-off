@@ -2,7 +2,7 @@
 from pathlib import Path
 
 
-JOKE = "The office printer only ever jams five minutes before a deadline, which technically makes it the most deadline-driven employee we have."
+JOKE = "The office fridge has a camera now, so I steal yogurt wearing a competitor’s lanyard."
 
 
 def write_joke(output_path):
